@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vivaz+ Care Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              vivaz: {
+                ink: "#18312f",
+                teal: "#2f8f83",
+                blue: "#5f9fb3",
+                mint: "#dff4ed",
+                sage: "#eef6ef",
+                cream: "#f4efe4",
+                stone: "#e8ebe6",
+                gold: "#e3b65f",
+                coral: "#d86f5f"
+              }
+            },
+            boxShadow: {
+              soft: "0 18px 50px rgba(24, 49, 47, 0.10)",
+              premium: "0 28px 80px rgba(24, 49, 47, 0.14)"
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-[#f8faf6] text-vivaz-ink">
+    <div id="root"></div>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="./src/app.js"></script>
+  </body>
+</html>
