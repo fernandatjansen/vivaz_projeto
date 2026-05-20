@@ -9,29 +9,6 @@ Protótipo web navegável para apresentação acadêmica do Tech Challenge fase 
 
 O projeto usa React e Tailwind CSS via CDN, então não precisa instalar dependências ou rodar backend. É necessário estar conectado à internet para carregar essas bibliotecas.
 
-## Como publicar na Vercel
-
-Este projeto é um site estático. Para publicar:
-
-1. Acesse https://vercel.com.
-2. Crie uma conta ou entre com sua conta do GitHub, Google ou e-mail.
-3. Na tela inicial da Vercel, clique em **Add New...**.
-4. Escolha **Project**.
-5. Se você tiver o projeto no GitHub, importe o repositório.
-6. Se não tiver GitHub, use a opção de upload/manual pela Vercel CLI ou coloque primeiro os arquivos em um repositório.
-7. Na configuração do projeto, deixe:
-   - **Framework Preset**: Other
-   - **Build Command**: vazio
-   - **Output Directory**: vazio ou `.`
-8. Clique em **Deploy**.
-9. Ao final, a Vercel vai gerar um link parecido com:
-
-```text
-https://vivaz-care-preview.vercel.app
-```
-
-Esse é o link que você pode compartilhar com professores e avaliadores.
-
 Arquivos importantes para o deploy:
 
 - `index.html`
@@ -40,7 +17,7 @@ Arquivos importantes para o deploy:
 - `assets/placeholders/`
 - `vercel.json`
 
-## Seções da landing premium
+## Seções da landing page
 
 - Hero premium com posicionamento da Vivaz+ como ecossistema de bem-viver.
 - Seção de problema/dilema das famílias.
@@ -59,21 +36,6 @@ Arquivos importantes para o deploy:
 - Dashboard familiar com indicadores mockados.
 - Formulário de interesse e validação.
 - Métricas simuladas do experimento.
-
-## Onde trocar imagens
-
-Os placeholders ficam em `assets/placeholders/`:
-
-- `hero-modular-living.png`
-- `modular-private-home.png`
-- `wellbeing-community.png`
-- `invisible-technology.png`
-- `family-dashboard.png`
-- `private-suite.png`
-- `autonomous-resident.png`
-- `discreet-detail.png`
-
-Para substituir por imagens reais, altere os caminhos no objeto `visualAssets` em `src/app.js`. A estrutura foi pensada para aceitar fotos, renders arquitetônicos ou imagens produzidas no Canva.
 
 ## Hipóteses que o protótipo ajuda a validar
 
